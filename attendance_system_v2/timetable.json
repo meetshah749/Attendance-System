@@ -1,0 +1,73 @@
+{
+    "meet@edu.com": {
+        "Monday": {
+            "09:00 - 10:00": {
+                "class": "TY3",
+                "subject": "DBMS"
+            },
+            "10:00 - 11:00": {
+                "class": "TY4",
+                "subject": "Math"
+            },
+            "13:00 - 14:00": {
+                "class": "TY3",
+                "subject": "CSS"
+            }
+        },
+        "Tuesday": {
+            "11:00 - 12:00": {
+                "class": "TY3",
+                "subject": "CSS"
+            }
+        },
+        "Wednesday": {
+            "09:00 - 10:00": {
+                "class": "TY4",
+                "subject": "Math"
+            }
+        },
+        "Thursday": {
+            "13:00 - 14:00": {
+                "class": "TY3",
+                "subject": "DBMS"
+            },
+            "14:00 - 15:00": {
+                "class": "TY3",
+                "subject": "CSS"
+            }
+        },
+        "Friday": {}
+    },
+    "tanisha@edu.com": {
+        "Monday": {
+            "12:00 - 13:00": {
+                "class": "TY3",
+                "subject": "AI"
+            }
+        },
+        "Wednesday": {
+            "10:00 - 11:00": {
+                "class": "TY3",
+                "subject": "AI"
+            }
+        }
+    },
+    "aadit@edu.com": {
+        "Tuesday": {
+            "09:00 - 10:00": {
+                "class": "TY4",
+                "subject": "DBMS"
+            },
+            "10:00 - 11:00": {
+                "class": "TY4",
+                "subject": "Math"
+            }
+        },
+        "Friday": {
+            "11:00 - 12:00": {
+                "class": "TY4",
+                "subject": "DWM"
+            }
+        }
+    }
+}

@@ -1,0 +1,24 @@
+{
+  "meet@edu.com": {
+    "password": "1234",
+    "name": "Meet Shah",
+    "classes": {"TY3": ["DBMS", "CSS"], "TY4": ["Math"]}
+  },
+  "tanisha@edu.com": {
+    "password": "123",
+    "name": "Teacher 2",
+    "classes": {"TY3": ["AI"]}
+  },
+  "aadit@edu.com": {
+    "password": "123",
+    "name": "Teacher 3",
+    "classes": {"TY4": ["DBMS", "Math", "DWM"]}
+  },
+  "t4@edu.com": {"password": "123", "name": "Teacher 4", "classes": {}},
+  "t5@edu.com": {"password": "123", "name": "Teacher 5", "classes": {}},
+  "t6@edu.com": {"password": "123", "name": "Teacher 6", "classes": {}},
+  "t7@edu.com": {"password": "123", "name": "Teacher 7", "classes": {}},
+  "t8@edu.com": {"password": "123", "name": "Teacher 8", "classes": {}},
+  "t9@edu.com": {"password": "123", "name": "Teacher 9", "classes": {}},
+  "t10@edu.com": {"password": "123", "name": "Teacher 10", "classes": {}}
+}
